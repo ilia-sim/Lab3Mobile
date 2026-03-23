@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lab3-Mobile</string>
+    <string name="dayText">Day %d</string>
+</resources>
